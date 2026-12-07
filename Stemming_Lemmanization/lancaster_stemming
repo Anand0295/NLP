@@ -1,0 +1,37 @@
+from nltk.stem import LancasterStemmer
+
+lancaster = LancasterStemmer()
+
+words = [
+    "running",
+    "runner",
+    "studies",
+    "happiness",
+    "organization",
+    "intention",
+    "easily",
+    "fairly",
+]
+
+print("\n lancaster stemmer results: ")
+for w in words:
+    print(w, "->", lancaster.stem(w))
+
+'''
+
+OUTPUT:
+
+ lancaster stemmer results: 
+running -> run
+runner -> run
+studies -> study
+happiness -> happy
+organization -> org 
+intention -> int NOTE: root of intention is intent but it is not giving correct root
+easily -> easy
+fairly -> fair
+
+Cuts the words to their root form. 
+It is more aggressive than porter stemmer. 
+It is faster than porter stemmer but it is not as accurate as porter stemmer.
+'''
