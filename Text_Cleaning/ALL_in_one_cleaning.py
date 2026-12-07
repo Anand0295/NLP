@@ -1,12 +1,12 @@
 # lowercasing,remove punctuations,numbers,stopwords,contractions,html tags,urls
 
-# import nltk
+import nltk
 from nltk.corpus import stopwords
 import contractions
 import re
 import streamlit as st
 
-# nltk.download('stopwords')
+nltk.download('stopwords')
 
 stop_words = set(stopwords.words("english"))
 
