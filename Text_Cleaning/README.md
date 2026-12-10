@@ -70,3 +70,8 @@
 * **Over-cleaning:** Removing punctuation, numbers, or emojis when they carry vital meaning (e.g., `"😊"` or `"!"` in sentiment analysis, or prices/dates in finance).
 * **Stop-word loss of negation:** Removing words like `"not"` or `"no"` can flip sentiment (`"not good"` $\rightarrow$ `"good"`).
 * **Blind lowercasing:** Destroys distinctions for Named Entity Recognition (e.g., `"Apple"` the company vs. `"apple"` the fruit, or `"US"` vs. `"us"`).
+
+
+## Live App
+
+[NLP Text cleaning and stopword removal app (Streamlit)](https://9sig99flcm4qdp2r5qkkq3.streamlit.app)
