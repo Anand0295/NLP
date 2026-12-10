@@ -2,3 +2,5 @@ contractions
 nltk
 streamlit
 transformers
+spacy
+scikit-learn
