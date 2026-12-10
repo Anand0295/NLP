@@ -6,7 +6,6 @@ st.title("Bag of Words Visualizer")
 
 raw_text = st.text_area(
     "Enter sentences (one per line)",
-    placeholder="The phone is good\nThe camera is good",
     height=150,
 )
 
