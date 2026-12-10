@@ -103,7 +103,7 @@ Considers **$N$ consecutive words** at a time (e.g., 4-grams, 5-grams, or a comb
 
 ## Disadvantages of N-Grams
 
-### 1. Huge Vocabulary Explosion
+### 1. Huge Vocabulary 
 Combining every possible pair or triplet of words dramatically increases the number of unique features.
 * *Example:* With just 2 short sentences (`"dog bites man"` and `"man bites dog"`), unigrams needed **3** features, whereas bigrams immediately jumped to **4** features (`dog bites`, `bites man`, `man bites`, `bites dog`). On a real dataset of 10,000 words, bigrams can easily create hundreds of thousands of features.
 
