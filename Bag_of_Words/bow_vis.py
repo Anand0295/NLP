@@ -24,7 +24,7 @@ if st.button("Generate BoW"):
                 columns=vectorizer.get_feature_names_out(),
                 index=[f"Doc {i + 1}" for i in range(len(sentences))],
             )
-            st.dataframe(df, use_container_width=True)
+            st.dataframe(df, width="stretch")
             st.caption(f"Vocabulary size: {len(df.columns)} | Documents: {len(df)}")
         except ValueError as e:
             st.error(f"Could not build vocabulary: {e}")
