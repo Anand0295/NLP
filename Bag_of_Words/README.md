@@ -72,3 +72,7 @@ Consider a small dataset of 3 documents (sentences):
 * **Equal weighting of common words:** Gives high counts to frequent filler words (`the`, `is`, `and`) unless explicitly filtered out.
 * **Out-of-Vocabulary (OOV) issue:** Any new word encountered during testing that was not seen during training is completely ignored.
 * **Memory overhead:** Produces large sparse matrices when `max_features` is not restricted on large corpora.
+
+## Live App
+
+[Bag of Words (Streamlit)]([https://nycairbnbprices-ythat8baubwgohpv7ze7xp.streamlit.app](https://f7s6ywpdt2shzaote8bhcg.streamlit.app)
