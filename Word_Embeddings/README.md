@@ -25,7 +25,10 @@ An **N-gram** is a contiguous sequence of $N$ items (usually words) extracted fr
 
 ### Formula for Number of N-Grams
 For a sentence containing $W$ words, the total number of N-grams generated is:
-$$\text{Total N-Grams} = W - N + 1$$
+
+$$
+\text{Total N-Grams} = W - N + 1
+$$
 
 ### Quick Walkthrough Example
 Consider the sentence: **`I love machine learning`** ($W = 4$ words)
@@ -110,28 +113,27 @@ Combining every possible pair or triplet of words dramatically increases the num
 A **sparse matrix** is a matrix in which **most of the elements are zero (`0`)** and only a very small fraction of elements are non-zero. Because each document only contains a tiny subset of all possible N-grams in the vocabulary, N-gram representations produce massive sparse matrices that waste memory and slow down computation.
 
 * **Tiny Sparse Matrix Example (from our Bigram table):**
-  $$
-  \begin{bmatrix}
-  1 & 1 & 0 & 0 \\
-  0 & 0 & 1 & 1
-  \end{bmatrix}
-  $$
-  Here, $50\%$ of the entries are `0`. With a 50,000-bigram vocabulary, a 10-word sentence will have **49,991 zeros** and only **9 ones**.
+
+| Document | `dog bites` | `bites man` | `man bites` | `bites dog` |
+| :--- | :---: | :---: | :---: | :---: |
+| Doc 1 | 1 | 1 | 0 | 0 |
+| Doc 2 | 0 | 0 | 1 | 1 |
+
+Here, 50% of the entries are `0`. With a 50,000-bigram vocabulary, a 10-word sentence will have **49,991 zeros** and only **9 ones**.
 
 #### Dense Matrix (The Solution)
 To overcome sparse matrix bloat, modern NLP uses **Word Embeddings** (such as Word2Vec, GloVe, or BERT) to represent text as a **dense matrix**—a compact matrix where **almost all elements are non-zero floating-point numbers** packed into fixed, low-dimensional vectors (e.g., 100 or 300 dimensions instead of 50,000).
 
 * **Tiny Dense Matrix Example (representing the same 2 documents):**
-  $$
-  \begin{bmatrix}
-  0.42 & -0.18 & 0.75 \\
-  -0.31 & 0.64 & 0.19
-  \end{bmatrix}
-  $$
-  Every position holds meaningful, continuous numerical information without wasting space on zeros.
+
+| Document | Dimension 1 | Dimension 2 | Dimension 3 |
+| :--- | :---: | :---: | :---: |
+| Doc 1 | 0.42 | -0.18 | 0.75 |
+| Doc 2 | -0.31 | 0.64 | 0.19 |
+
+Every position holds meaningful, continuous numerical information without wasting space on zeros.
 
 ### 3. No Semantic Meaning (Out-of-Vocabulary & Synonym Blindness)
 N-grams rely purely on exact string matching and do not understand that different words can share the same meaning.
 * *Example:* The bigram `"dog bites"` has zero similarity to `"hound attacks"` or `"puppy nips"`—the model treats them as completely unrelated features.
 * *Solution:* **Word Embeddings** map semantically similar words and phrases close together in continuous vector space, solving both sparsity and semantic blindness.
-
