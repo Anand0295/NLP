@@ -39,9 +39,9 @@ Consider the sentence: **`I love machine learning`** ($W = 4$ words)
 
 ---
 
-## Types of N-Grams with Example Tables
+## Types of N-Grams with Examples
 
-Using the two contrasting sentences from the whiteboard:
+Using the two contrasting sentences :
 * **Doc 1:** `dog bites man`
 * **Doc 2:** `man bites dog`
 
