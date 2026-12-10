@@ -75,4 +75,4 @@ Consider a small dataset of 3 documents (sentences):
 
 ## Live App
 
-[Bag of Words (Streamlit)]([https://nycairbnbprices-ythat8baubwgohpv7ze7xp.streamlit.app](https://f7s6ywpdt2shzaote8bhcg.streamlit.app)
+[Bag of Words (Streamlit)](https://f7s6ywpdt2shzaote8bhcg.streamlit.app)
