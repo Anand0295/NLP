@@ -77,3 +77,8 @@ flowchart TD
 
 * Maps words into dense, continuous numerical vectors that capture semantic meaning, context, and relationships between similar words (e.g., Word2Vec, GloVe, BERT).
 * **Example:** `"phone"` $\rightarrow$ `[0.24, -0.81, 0.53, 0.12, ...]` *(similar words like `"mobile"` have nearby vectors)*
+
+## Live App
+
+- **Bag of Words Visualizer:** https://f7s6ywpdt2shzaote8bhcg.streamlit.app/
+- **Text Cleaning App:** https://9sig99flcm4qdp2r5qkkq3.streamlit.app/
